@@ -1,3 +1,3 @@
-Menu
+Modelo conceptual
 -
-[uno](uno)
+[Enunciado](uno)
