@@ -5,7 +5,7 @@ Modelo conceptual
 
 ***
 
-Analisis
+Análisis
 
 - [Requerimientos](Requerimientos)
 - [Historia de usuario](Historias)
