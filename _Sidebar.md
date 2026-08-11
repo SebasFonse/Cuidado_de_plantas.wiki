@@ -1,3 +1,3 @@
 Modelo conceptual
 -
-- [Enunciado](Enunciado)
+- [Enunciado del proyecto](Enunciado)
