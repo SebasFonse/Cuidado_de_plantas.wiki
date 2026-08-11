@@ -1,4 +1,4 @@
-# Planta-Cert Plataforma de cuidado y germinación de plantas 
+Planta-Cert Plataforma de cuidado y germinación de plantas 
 
 ## Descripción del producto
 
