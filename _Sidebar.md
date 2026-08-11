@@ -8,7 +8,7 @@ Modelo conceptual
 Análisis
 
 - [Requerimientos](Requerimientos)
-- [Historia de usuario](Historias)
+- [Historias de usuario](Historias)
 - [BackLog](BackLog)
 
 ***
