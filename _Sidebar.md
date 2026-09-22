@@ -9,8 +9,11 @@ Análisis
 - [Requerimientos](Requerimientos)
 - [Historias de usuario](Historias)
 - [Backlog](Backlog)
-- [Backlog sprint 1](sprint1)
+
 
 ***
 
-Diagrama UML de la solución
+Desarrollo
+
+- [Backlog sprint 1](sprint1)
+
