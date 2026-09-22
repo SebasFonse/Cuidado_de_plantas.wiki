@@ -1,4 +1,5 @@
-**Fecha:** 21/09/2026 - **Hora:** 9:05 p.m.
+
+**Daily1** **Fecha:** 21/09/2026 - **Hora:** 9:05 p.m.
 
 
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
