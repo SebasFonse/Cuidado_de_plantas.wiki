@@ -1,4 +1,4 @@
-| Identificador | HU02 |
+| Identificador | RQ4-HU01|
 |---|---|
 | **Nombre** | Agregar nueva planta al catálogo |
 | **Descripción** | Como usuario, quiero agregar una planta nueva a mi catálogo ingresando su nombre, especie, ubicación, descripción y una foto mediante enlace, para poder llevar un registro personal de mis plantas. |
