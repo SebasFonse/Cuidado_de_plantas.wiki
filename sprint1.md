@@ -1,7 +1,7 @@
 
 Código | Historia de Usuario | PHU | Responsable
 -- | -- | -- | --
-HU001 | Registrar nuevo libro | M | kkagehirak@ucentral.edu.co
-HU002 | Añadir información opcional al libro | L | jnietor4@ucentral.edu.co
+HU001 | Registro de usuarios | M | pcaballerov@ucentral.edu.co
+HU002 | Creación de Plantas | L | sfonsecaa1@ucentral.edu.co
 
 
