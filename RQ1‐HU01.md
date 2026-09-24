@@ -1,0 +1,6 @@
+| Identificador | RQ1-HU01 |
+|---|---|
+| **Nombre** | Registrar nueva cuenta de usuario |
+| **Descripción** | Como usuario nuevo, quiero registrarme ingresando mi nombre completo, correo electrónico y contraseña desde un enlace accesible en la pantalla de inicio de sesión, para poder crear mi propia cuenta en la aplicación. |
+| **Criterios de aceptación** | • La pantalla de inicio de sesión debe mostrar un enlace visible para ir al registro<br>• El campo Nombre completo no debe estar vacío (1-100 caracteres)<br>• El campo Correo electrónico debe tener un formato válido (ejemplo@dominio.com)<br>• No debe existir otra cuenta registrada con el mismo correo electrónico<br>• La contraseña debe tener mínimo 8 caracteres<br>• La contraseña debe guardarse encriptada, nunca en texto plano<br>• Al registrarse exitosamente, el sistema debe redirigir al inicio de sesión<br>• Debe mostrarse un mensaje flotante de confirmación al crear la cuenta<br>• En caso de error, mostrar un mensaje contextual específico indicando el problema |
+| **Mockups** ||
