@@ -6,5 +6,5 @@
 
 | HU       | Developer                        | ¿Qué ha hecho?                                                                                                   | ¿Existe algún bloqueante?                                                        | ¿Qué voy a hacer?                                                                                       |
 |----------|----------------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
-| [RQ1-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU01) | Paula Valeria Caballero Velandia |  |  |  |
+| RQ1-HU01| Paula Valeria Caballero Velandia |  |  |  |
 | RQ4-HU01 | Sebastian Andres Fonseca Acuña   | Revisión de la historia de usuario y análisis de los campos requeridos para registrar una planta (nombre, especie, ubicación, descripción). | Ninguno.                                                                         | Configurar el entorno de desarrollo y comenzar con la estructura del Frontend y backend .                   |
