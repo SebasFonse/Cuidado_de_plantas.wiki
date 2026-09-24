@@ -1,6 +1,0 @@
-| Identificador | RQ4-HU01 |
-|---|---|
-| **Nombre** | Agregar nueva planta al catálogo |
-| **Descripción** | Como usuario, quiero agregar una planta nueva a mi catálogo ingresando su nombre, especie, ubicación, descripción y una foto mediante enlace, para poder llevar un registro personal de mis plantas. |
-| **Criterios de aceptación** | • El campo Nombre no debe estar vacío (1-100 caracteres)<br>• El campo Especie no debe estar vacío (1-100 caracteres)<br>• El campo Ubicación no debe superar los 100 caracteres<br>• El campo Descripción no debe superar los 500 caracteres<br>• La URL de la imagen debe tener un formato válido (http:// o https://)<br>• La planta debe quedar asociada únicamente a la cuenta del usuario autenticado<br>• Al guardar exitosamente, el formulario debe cerrarse y la planta aparecer en el catálogo<br>• Debe mostrarse un mensaje flotante de confirmación al guardar exitosamente<br>• En caso de error, mostrar un mensaje contextual específico indicando el problema |
-| **Mockups** |  |
