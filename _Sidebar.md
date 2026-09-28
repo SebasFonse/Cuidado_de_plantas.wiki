@@ -16,7 +16,7 @@ Análisis
 Desarrollo
 
 - [Backlog sprint 1](sprint1)
-- [[Daily's Sprint 1|Daily1]]
+
 
 
 
