@@ -1,3 +1,14 @@
+**Daily3 Fecha:** 27/09/2026 - **Hora:** 9:00 p.m.
+
+**Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| [RQ1-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ1%E2%80%90HU01) | Paula Valeria Caballero Velandia | Apoyo en el desarrollo del frontend en Flutter: elaboración del código de la estructura base (tema, login, pantalla de inicio y validadores), de la pantalla de registro de usuario (RQ1-HU01) y del formulario y catálogo de plantas (RQ4-HU01). Entrega del código a Sebastian para su carga e integración en el repositorio. | Ninguno. | Apoyar la revisión de las pruebas manuales y la siguiente historia de usuario del sprint. |
+| [RQ4-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ4%E2%80%90HU01) | Sebastian Andres Fonseca Acuña | Instalación y configuración de Flutter en el entorno de desarrollo. Carga del código del frontend en el repositorio: estructura base y cada historia de usuario en su rama (RQ1-HU01 y RQ4-HU01), integradas en test y luego en develop mediante Pull Request. Pipeline de CI para Flutter en GitHub Actions con todas las pruebas en verde. Verificación del funcionamiento completo en Chrome, conectado al backend Quarkus. | Se presentaron y resolvieron: (1) Flutter no estaba instalado ni en el PATH; se instaló clonando el SDK y configurando la variable de entorno. (2) Fallos en pruebas del backend por la validación de la URL de imagen vacía; se ajustó la expresión regular. (3) Al integrar, la rama tomó una versión desactualizada de develop; se corrigió con merge desde origin/develop. (4) Un Pull Request quedó apuntando a main; se cerró y se rehízo hacia test. | Documentar las evidencias de las pruebas manuales. Iniciar el inicio de sesión real (RQ-02) para reemplazar el acceso temporal por ID. |
+
+*******
+
 **Daily2 Fecha:** 23/09/2026 - **Hora:** 9:00 p.m.
 
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
