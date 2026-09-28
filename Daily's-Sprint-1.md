@@ -1,4 +1,4 @@
-**Daily3 Fecha:** 27/09/2026 - **Hora:** 9:00 p.m.
+**Daily3 Fecha:** 27/09/2026 - **Hora:** 8:47 p.m.
 
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
 
