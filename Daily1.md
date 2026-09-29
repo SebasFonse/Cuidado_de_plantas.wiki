@@ -1,3 +1,16 @@
+---
+
+**Daily4 Fecha:** 28/09/2026 - **Hora:** 11:30 p.m.
+
+**Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| [RQ1-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ1%E2%80%90HU01) | Paula Valeria Caballero Velandia |  Mi compañera esta incapacitad|  Mi compañera esta incapacitad | Mi compañera esta incapacitad|
+| [RQ4-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ4%E2%80%90HU01) | Sebastian Andres Fonseca Acuña | Creación de la base de datos PostgreSQL en Neon para guardar la información de las historias RQ1-HU01 y RQ4-HU01. Migración del backend Quarkus desde H2 en memoria a PostgreSQL, manteniendo H2 solo para las pruebas automáticas. Manejo de credenciales con archivo .env fuera del repositorio. Verificación con consultas SQL en Neon: usuarios registrados con contraseña cifrada (BCrypt) y plantas asociadas a su usuario, que se conservan al reiniciar la aplicación. Actualización de las historias RQ1-HU01 y RQ4-HU01 en la Wiki con la implementación real y sus criterios de aceptación. Integración en test y develop mediante Pull Request con el CI en verde. | Se presentaron y resolvieron: (1) la cadena de conexión de Neon no era compatible directamente con Java; se adaptó al formato JDBC y se usó la conexión directa en lugar del pooler. (2) Windows Smart App Control bloqueó la
+
+****
+
 **Daily3 Fecha:** 27/09/2026 - **Hora:** 8:47 p.m.
 
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
