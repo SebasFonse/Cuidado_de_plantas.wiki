@@ -1,4 +1,17 @@
----
+## Daily 5
+
+**Fecha:** 30/09/2026 - **Hora:** 10:30 p.m.
+
+**Invitados:** -
+
+**Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
+
+| HU       | Developer                        | ¿Qué ha hecho?                                                                                                   | ¿Existe algún bloqueante? | ¿Qué voy a hacer?                                    |
+|----------|----------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------|------------------------------------------------------|
+|[RQ1-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ1%E2%80%90HU01) | Paula Valeria Caballero Velandia | HU terminada: registro de usuario en backend (Quarkus) y frontend (Flutter), integrada en `develop` con CI en verde. | Ninguno.                  | Cierre del Sprint 1 y planeación del Sprint 2.       |
+| [RQ4-HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ4%E2%80%90HU01) | Sebastian Andres Fonseca Acuña   | HU terminada: registro de plantas y catálogo "Mis plantas" en backend (Quarkus) y frontend (Flutter), integrada en `develop` (PR #8) con CI en verde. | Ninguno.                  | Cierre del Sprint 1 y planeación del Sprint 2.       |
+
+***
 
 **Daily4 Fecha:** 28/09/2026 - **Hora:** 11:30 p.m.
 
