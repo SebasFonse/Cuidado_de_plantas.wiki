@@ -15,7 +15,7 @@
 
 # Desarrollo 
 
-spint 1
+## spint 1
 
 - [Backlog sprint](sprint1)
 - [Daily's Sprint](Daily1)
