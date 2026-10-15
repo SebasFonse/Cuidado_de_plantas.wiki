@@ -15,6 +15,8 @@
 
 # Desarrollo 
 
+- [Backlog General](Backlog)
+
 ## spint 1
 
 - [Backlog sprint](sprint1)
