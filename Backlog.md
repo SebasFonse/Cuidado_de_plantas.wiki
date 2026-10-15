@@ -71,5 +71,3 @@
 | ↳ RQ18-HU01 | Cuidados pendientes organizados por urgencia | 25 | | | | |
 | **RQ-19** | **Historial de diagnósticos** | | | | | |
 | ↳ RQ19-HU01 | Historial de diagnósticos de la planta | 40 | | | | |
-
-\* PHU: Puntos de Historia de Usuario. Prioridad: 1 = se desarrolla primero.
