@@ -5,11 +5,11 @@
 | [HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ1%E2%80%90HU01) | Registrar nueva cuenta de usuario | 5 | X | | Paula |
 | [HU02](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/RQ4%E2%80%90HU01) | Agregar nueva planta al catálogo | 8 | X | | Sebastian |
 | HU03 | Iniciar sesión con correo y contraseña | | | | |
-| HU04 | Ver listado de plantas del catálogo | | | | |
+| HU04 | Ver listado de plantas del catálogo | | | X | |
 | HU05 | Ver detalle completo de la planta | | | | |
 | HU06 | Editar datos de una planta | | | | |
 | HU07 | Confirmación antes de eliminar una planta | | | | |
-| HU08 | Agregar cuidado periódico a una planta | | | | |
+| HU08 | Agregar cuidado periódico a una planta | | | X | |
 | HU09 | Cálculo automático del próximo cuidado | | | | |
 | HU10 | Tarjetas de cuidados de la planta | | | | |
 | HU11 | Marcar cuidado como realizado | | | | |
@@ -35,3 +35,4 @@
 | HU31 | Activar verificación en dos pasos | | | | |
 | HU32 | Solicitar código de 6 dígitos al iniciar sesión | | | | |
 | HU33 | Desactivar verificación en dos pasos | | | | |
+
