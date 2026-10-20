@@ -1,0 +1,19 @@
+**Daily7 Fecha:** 19/10/2026 - **Hora:** 8:00 p.m.
+
+**Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| RQ4-HU02 | Paula Valeria Caballero Velandia | Creación de la rama de la historia desde develop. Revisión del endpoint que consulta las plantas del usuario y de la pantalla "Mis plantas" en Flutter para identificar los ajustes del listado. | Ninguno. | Ajustar el listado para mostrar nombre, especie, ubicación e imagen de cada planta, y un mensaje cuando el catálogo esté vacío. |
+| RQ7-HU01 | Sebastian Andres Fonseca Acuña | Creación de la rama de la historia desde develop. Diseño de la entidad Cuidado asociada a Planta: tipo (riego, fertilización, poda, exposición a la luz, trasplante u otro), frecuencia en días, fecha del último cuidado y notas opcionales. | Ninguno. | Implementar el endpoint para registrar un cuidado en una planta, con validaciones (frecuencia mayor a 0, fecha no futura) y sus pruebas automáticas. |
+
+***
+
+**Daily6 Fecha:** 15/10/2026 - **Hora:** 8:30 p.m.
+
+**Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| RQ4-HU02 | Paula Valeria Caballero Velandia | Planeación del Sprint 2. Revisión de la historia de usuario y de lo entregado en el Sprint 1 con el catálogo "Mis plantas", para definir qué falta en el listado. | Ninguno. | Crear la rama de la historia y revisar el endpoint de consulta de plantas y la pantalla del catálogo en Flutter. |
+| RQ7-HU01 | Sebastian Andres Fonseca Acuña | Planeación del Sprint 2. Revisión de la historia de usuario y análisis de los campos del cuidado periódico (tipo, frecuencia en días, última fecha y notas). | Ninguno. | Crear la rama de la historia y diseñar la entidad Cuidado con su relación a Planta. |
