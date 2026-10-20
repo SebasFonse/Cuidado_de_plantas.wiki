@@ -1,0 +1,6 @@
+| Identificador | RQ4-HU02 |
+|---|---|
+| **Nombre** | Ver listado de plantas del catálogo |
+| **Descripción** | Como usuario, quiero ver el listado de todas las plantas registradas en mi catálogo con su nombre, especie, ubicación e imagen, para poder consultar rápidamente mi colección y encontrar la planta que necesito. |
+| **Criterios de aceptación** | • El listado debe mostrar únicamente las plantas asociadas a la cuenta del usuario autenticado<br>• Cada planta debe mostrarse en una tarjeta con su nombre, especie, ubicación e imagen<br>• Si la imagen no existe o el enlace no carga, debe mostrarse una imagen por defecto<br>• Las plantas deben aparecer ordenadas de la más reciente a la más antigua<br>• Si el usuario no tiene plantas registradas, debe mostrarse un mensaje indicando que el catálogo está vacío<br>• Debe mostrarse un botón visible para agregar una nueva planta<br>• Al agregar una planta, el listado debe actualizarse automáticamente<br>• Mientras se cargan los datos, debe mostrarse un indicador de carga<br>• En caso de error, mostrar un mensaje contextual específico indicando el problema |
+| **Mockups** ||
