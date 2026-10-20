@@ -5,11 +5,11 @@
 | [HU01](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU01) | Registrar nueva cuenta de usuario | 5 | X | | Paula |
 | [HU02](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU02) | Agregar nueva planta al catálogo | 8 | X | | Sebastian |
 | HU03 | Iniciar sesión con correo y contraseña | | | | |
-| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Ver listado de plantas del catálogo | 5 | | X | Sebastian |
+| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Ver listado de plantas del catálogo | 5 | | X | Paula |
 | HU05 | Ver detalle completo de la planta | | | | |
 | HU06 | Editar datos de una planta | | | | |
 | HU07 | Confirmación antes de eliminar una planta | | | | |
-| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Agregar cuidado periódico a una planta | 8 | | X | Paula |
+| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Agregar cuidado periódico a una planta | 8 | | X | Sebastian |
 | HU09 | Cálculo automático del próximo cuidado | | | | |
 | HU10 | Tarjetas de cuidados de la planta | | | | |
 | HU11 | Marcar cuidado como realizado | | | | |
