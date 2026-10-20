@@ -9,7 +9,7 @@
 | HU05 | Ver detalle completo de la planta | | | | |
 | HU06 | Editar datos de una planta | | | | |
 | HU07 | Confirmación antes de eliminar una planta | | | | |
-| HU08 | Agregar cuidado periódico a una planta | | | X | |
+| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Agregar cuidado periódico a una planta | | | X | |
 | HU09 | Cálculo automático del próximo cuidado | | | | |
 | HU10 | Tarjetas de cuidados de la planta | | | | |
 | HU11 | Marcar cuidado como realizado | | | | |
