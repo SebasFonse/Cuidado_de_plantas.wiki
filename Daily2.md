@@ -1,3 +1,15 @@
+**Daily8 Fecha:** 24/10/2026 - **Hora:** 4:45 p.m.
+ 
+**Asistentes:** (Developers) Sebastian Andres Fonseca Acuña
+ 
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia |  |  |  |
+| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Sebastian Andres Fonseca Acuña | Implementación completa de la historia. Backend: entidad Cuidado asociada a Planta, endpoint para registrar y listar cuidados con validaciones (tipo de la lista, frecuencia de 1 a 365 días, fecha no futura, notas de máximo 500 caracteres) y control para que solo se agreguen cuidados a plantas del usuario, con sus pruebas automáticas. Frontend en Flutter: pantalla de información de la planta con sus cuidados y formulario para agregar cuidado con calendario, mensaje de confirmación y mensajes de error. Integración por PR a test (#14) y a develop (#15) con el CI en verde. | Ninguno. | Apoyar la integración de HU04 en develop y preparar el cierre del Sprint 2. |
+ 
+***
+
+
 **Daily7 Fecha:** 19/10/2026 - **Hora:** 8:00 p.m.
  
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
