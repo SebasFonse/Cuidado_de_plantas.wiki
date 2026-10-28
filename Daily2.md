@@ -1,3 +1,14 @@
+**Daily9 Fecha:** 26/10/2026 - **Hora:** 8:00 p.m.
+ 
+**Asistentes:** (Developers) Sebastian Andres Fonseca Acuña
+ 
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia |  |  |  |
+| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Sebastian Andres Fonseca Acuña | Despliegue de la aplicación en Vercel con lo integrado en develop (HU01, HU02 y HU08). Backend Quarkus publicado como contenedor (Dockerfile) en https://plantacert-api.vercel.app/api, conectado a la base de datos en Neon mediante variables de entorno, con el puerto y los dominios permitidos (CORS) configurables. Frontend Flutter web publicado en https://cuidadodeplantas-frontend.vercel.app. La rama develop quedó como producción en ambos proyectos. Se agregó al CI la construcción y verificación de la imagen Docker y la compilación de Flutter web (PR #16 a test y #17 a develop). Verificación en línea del listado de plantas y del registro de cuidados. | Vercel construyó inicialmente el proyecto como sitio estático y no como contenedor; se resolvió cambiando el Framework Preset a Container. Swagger en producción quedó en /swagger-ui/ fuera de /api. | Generar el APK de la aplicación móvil apuntando a la API publicada en Vercel. |
+ 
+***
+ 
 **Daily8 Fecha:** 24/10/2026 - **Hora:** 4:45 p.m.
  
 **Asistentes:** (Developers) Sebastian Andres Fonseca Acuña
@@ -8,8 +19,8 @@
 | [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Sebastian Andres Fonseca Acuña | Implementación completa de la historia. Backend: entidad Cuidado asociada a Planta, endpoint para registrar y listar cuidados con validaciones (tipo de la lista, frecuencia de 1 a 365 días, fecha no futura, notas de máximo 500 caracteres) y control para que solo se agreguen cuidados a plantas del usuario, con sus pruebas automáticas. Frontend en Flutter: pantalla de información de la planta con sus cuidados y formulario para agregar cuidado con calendario, mensaje de confirmación y mensajes de error. Integración por PR a test (#14) y a develop (#15) con el CI en verde. | Ninguno. | Apoyar la integración de HU04 en develop y preparar el cierre del Sprint 2. |
  
 ***
-
-
+ 
+ 
 **Daily7 Fecha:** 19/10/2026 - **Hora:** 8:00 p.m.
  
 **Asistentes:** (Developers) Paula Valeria Caballero Velandia / Sebastian Andres Fonseca Acuña
