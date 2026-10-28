@@ -1,6 +1,6 @@
 **Daily9 Fecha:** 26/10/2026 - **Hora:** 8:00 p.m.
  
-**Asistentes:** (Developers) Sebastian Andres Fonseca Acuña
+**Asistentes:** (Developers) Sebastian Andres Fonseca Acuña y Paula Valeria Caballero Velandia
  
 | HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--|:--:|:--|
