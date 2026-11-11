@@ -32,7 +32,6 @@
 
 ## spint 3
 
-- [Backlog sprint](sprint3)
 - [Daily's Sprint](Daily3)
 - [Retrospectiva](Retrospectiva3)
 
