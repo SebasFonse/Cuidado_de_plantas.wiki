@@ -1,4 +1,15 @@
-**Daily11 Fecha:** 11/11/2026 - **Hora:** 3:15 p.m.
+**Daily12 Fecha:** 17/11/2026 - **Hora:** 1:00 p.m.
+ 
+**Asistentes:** (Developers) Sebastian Andres Fonseca Acuña y Paula Valeria Caballero Velandia
+ 
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--|:--:|:--|
+| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia | Limpieza del diseño de la app (rama feature/diseno-foto-planta): componente compartido para la foto de la planta, que ahora acompaña todos los módulos con animación (inicio con la fila "Tus plantas", catálogo, página de la planta con portada y formulario de nuevo cuidado). Formulario de agregar planta dividido en secciones con vista previa de la foto. Pruebas automáticas nuevas y CI en verde. PR [#24](https://github.com/SebasFonse/Cuidado_de_plantas/pull/24) abierto hacia test. | Ninguno. | Revisar el PR #24 con el equipo, probar en el APK y en test, e integrar a develop. |
+| | Sebastian Andres Fonseca Acuña | | | |
+ 
+***
+ 
+**Daily11 Fecha:** 11/11/2026 - **Hora:** 3:15 p.m.**Daily11 Fecha:** 11/11/2026 - **Hora:** 3:15 p.m.
  
 **Asistentes:** (Developers) Sebastian Andres Fonseca Acuña y Paula Valeria Caballero Velandia
  
