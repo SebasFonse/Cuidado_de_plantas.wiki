@@ -2,8 +2,6 @@
  
 **Asistentes:** (Developers) Sebastian Andres Fonseca Acuña y Paula Valeria Caballero Velandia
  
-| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia | Limpieza del diseño de la app (rama feature/diseno-foto-planta): la foto de la planta ahora acompaña todos los módulos con animación (inicio con la fila "Tus plantas", catálogo, página de la planta con portada y formulario de nuevo cuidado), y el formulario de agregar planta quedó dividido en secciones con vista previa de la foto. Ajuste pedido por el profesor: cuando la planta no tiene foto, el ícono corresponde a su tipo según la especie o el nombre (🌵 cactus, 🌸 orquídea, 🌹 rosa, 🌳 árbol, 🌿 aromática, etc.). También se corrigió que en la versión web no cargaban algunas fotos de internet. Pruebas automáticas nuevas y CI en verde. PR [#24](https://github.com/SebasFonse/Cuidado_de_plantas/pull/24) abierto hacia test. | Ninguno. | Revisar el PR #24 con el equipo, mostrar los cambios al profesor e integrar a test y develop. |
- 
 ***
  
 **Daily11 Fecha:** 11/11/2026 - **Hora:** 3:15 p.m.**Daily11 Fecha:** 11/11/2026 - **Hora:** 3:15 p.m.
@@ -12,8 +10,7 @@
  
 | HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--|:--:|:--|
-| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia | Revisión de los avances integrados (filtro, base de datos de especies y ajuste de días) y planificación del rediseño: se identificó que la foto de la planta solo aparecía en el catálogo y en el detalle, y se definió que debe acompañar todos los módulos. | Ninguno. | Implementar el rediseño: foto de la planta en inicio, catálogo, detalle y formulario de cuidados, y ordenar el formulario de agregar planta por secciones. |
-| [HU08](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU08) | Sebastian Andres Fonseca Acuña | Barra de búsqueda del catálogo terminada y subida a la rama feature/mejoras-profesor con el CI en verde. Creación de la base de datos de especies: tabla especies en Neon que se llena al arrancar la API con especies comunes (nombre científico y común) y endpoint GET /api/especies con búsqueda; al registrar una planta el campo Especie sugiere las especies mientras se escribe. | Ninguno. | Ajuste de días del cuidado: agregar el primer día y el último día del periodo (por ejemplo, desde cuándo y hasta cuándo se riega), con calendario, atajos de duración (sin fin, 1 semana, 1 mes, 3 meses) y validación para que el último día no quede antes del primero. Mostrar en cada cuidado su periodo, la próxima fecha y su estado (en N días, toca hoy, atrasado o periodo terminado). Integrar por PR a test y a develop. |
+| [HU04](https://github.com/SebasFonse/Cuidado_de_plantas/wiki/HU04) | Paula Valeria Caballero Velandia | Limpieza del diseño de la app (rama feature/diseno-foto-planta): la foto de la planta ahora acompaña todos los módulos con animación (inicio con la fila "Tus plantas", catálogo, página de la planta con portada y formulario de nuevo cuidado), y el formulario de agregar planta quedó dividido en secciones con vista previa de la foto. Ajuste pedido por el profesor: cuando la planta no tiene foto, el ícono corresponde a su tipo según la especie o el nombre (🌵 cactus, 🌸 orquídea, 🌹 rosa, 🌳 árbol, 🌿 aromática, etc.). También se corrigió que en la versión web no cargaban algunas fotos de internet. Pruebas automáticas nuevas y CI en verde. PR [#24](https://github.com/SebasFonse/Cuidado_de_plantas/pull/24) abierto hacia test. | Ninguno. | Revisar el PR #24 con el equipo, mostrar los cambios al profesor e integrar a test y develop. |
  
 ***
  
